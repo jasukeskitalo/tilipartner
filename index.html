@@ -399,12 +399,16 @@
         }
 
         .footer-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
+            display: flex;
+            justify-content: center;
             max-width: 800px;
             margin: 0 auto 40px auto;
             text-align: left;
+        }
+
+        .footer-col {
+            width: 100%;
+            max-width: 360px;
         }
 
         .footer-col h3 {
@@ -459,8 +463,6 @@
             }
 
             .footer-grid {
-                grid-template-columns: 1fr;
-                gap: 24px;
                 text-align: center;
             }
         }
@@ -626,10 +628,4 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 TiliPartner. Kaikki oikeudet pidätetään. Digitaalista kirjanpitoa Suomessa.</p>
-            </div>
-        </div>
-    </footer>
-
-</body>
-</html>
+                <p>&copy; 2026 TiliPartner. Kaikki oike
