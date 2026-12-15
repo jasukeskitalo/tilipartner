@@ -399,26 +399,26 @@
         }
 
         .footer-grid {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 40px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: start;
+            column-gap: 80px;
+            max-width: 760px;
             margin: 0 auto 40px auto;
+        }
+
+        .footer-brand {
+            justify-self: end;
+            padding-top: 2px;
         }
 
         .footer-brand .logo {
             color: #FFFFFF;
-            margin-bottom: 12px;
-        }
-
-        .footer-brand p {
-            color: #94A3B8;
-            font-size: 0.95rem;
-            max-width: 320px;
         }
 
         .footer-col {
-            text-align: right;
+            justify-self: start;
+            text-align: left;
         }
 
         .footer-col h3 {
@@ -473,17 +473,15 @@
             }
 
             .footer-grid {
-                flex-direction: column;
-                align-items: center;
-                gap: 28px;
+                grid-template-columns: 1fr;
+                justify-items: center;
+                row-gap: 28px;
                 text-align: center;
             }
 
-            .footer-brand p {
-                margin: 0 auto;
-            }
-
+            .footer-brand,
             .footer-col {
+                justify-self: center;
                 text-align: center;
             }
         }
@@ -646,7 +644,6 @@
                         <i class="fa-solid fa-calculator"></i>
                         <span>Tili<span class="accent">Partner</span></span>
                     </a>
-                    <p>Nykyaikaista ja täysin digitaalista kirjanpitoa yrityksesi arkeen.</p>
                 </div>
                 <div class="footer-col">
                     <h3>Yhteystiedot</h3>
